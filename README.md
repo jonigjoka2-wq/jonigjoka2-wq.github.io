@@ -116,7 +116,7 @@ footer { text-align:center; padding:60px; background: linear-gradient(90deg, var
     <div class="card">
       <h3>Webside Premium</h3>
       <p>10+ faqe, SEO e optimizuar, forma & galeri përfshirë.</p>
-      <p>Animacione të personalizuara dhe elemente interaktive.</p>
+      <p>Animacione të personalizuara Cmimi: 59.99€.</p>
       <p>Cmimi: 59.99€</p>
     </div>
   </div>
