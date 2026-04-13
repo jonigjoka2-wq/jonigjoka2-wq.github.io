@@ -198,10 +198,4 @@ particlesJS("particles", {
     "line_linked":{"enable":true,"distance":150,"color":"#00d4ff","opacity":0.2,"width":1},
     "move":{"enable":true,"speed":2,"direction":"none","random":true,"straight":false,"out_mode":"out"}
   },
-  "interactivity": {"detect_on":"canvas","events":{"onhover":{"enable":true,"mode":"repulse"}}},
-  "retina_detect": true
-});
-</script>
-
-</body>
-</html>
+  "interactivity": {"detect_on":"canvas","events"
